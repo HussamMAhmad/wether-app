@@ -1,70 +1,45 @@
-# Getting Started with Create React App
+# 🌤️ Weather Dashboard (Redux + Material UI)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A dynamic and responsive weather application built with **React 19**, **Redux Toolkit**, and **Material UI**. This project demonstrates the integration of third-party APIs with a centralized state management system, featuring a fully localized interface (Arabic/English) with automatic RTL/LTR layout switching.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## ✨ Features
 
-### `npm start`
+-   🌍 **Multi-language Support:** Seamlessly toggle between Arabic and English using `react-i18next`.
+-   🔄 **State Management:** Utilizes **Redux Toolkit** for handling global state, including asynchronous API calls via `createAsyncThunk`.
+-   🎨 **Modern UI:** Styled with **Material UI (MUI)**, featuring a custom theme, responsive containers, and IBM plex fonts for enhanced Arabic typography.
+-   📅 **Time & Date Formatting:** Integrated with `Moment.js` to provide localized dates and times.
+-   ⏳ **Loading States:** Smooth user experience with MUI `CircularProgress` during data fetching.
+-   📱 **Responsive Design:** Fully optimized for different screen sizes, centering the weather card perfectly on all devices.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠 Tech Stack
 
-### `npm test`
+-   **Framework:** [React 19](https://react.dev/)
+-   **State Management:** [Redux Toolkit](https://redux-toolkit.js.org/)
+-   **UI Library:** [Material UI (MUI)](https://mui.com/)
+-   **Localization:** [i18next](https://www.i18next.com/) & [react-i18next](https://react.i18next.com/)
+-   **Date Handling:** [Moment.js](https://momentjs.com/)
+-   **Icons:** [MUI Icons](https://mui.com/material-ui/material-icons/)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🏗 Architecture & Logic
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+The project follows a clean architecture by separating logic from the UI:
+1.  **Slices (Redux):** The weather data fetching logic is encapsulated in `wethreApiSlice.js`, handling the pending, fulfilled, and rejected states.
+2.  **Localization Logic:** Dynamically updates the document direction (`dir="rtl" / "ltr"`) and the locale of `moment` and `i18n` based on the user's choice.
+3.  **Theming:** A custom `ThemeProvider` is used to maintain a consistent color palette (`#0d47a1`) and custom font families across the app.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🚀 Getting Started
 
-### `npm run eject`
+To run this project locally:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### 1. Clone the repository
+```bash
+git clone [https://github.com/HussamMAhmad/weather-app-redux.git](https://github.com/HussamMAhmad/weather-app-redux.git)
+cd weather-app-redux
